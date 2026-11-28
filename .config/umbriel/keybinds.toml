@@ -1,0 +1,259 @@
+[keybinds]
+
+# ------------------------------------------------------------------------------
+# Applications
+# ------------------------------------------------------------------------------
+
+"Mod+Space" = { action = "spawn vicinae toggle", repeat = false }
+"Mod+Return" = { action = "spawn rio", repeat = false }
+"Mod+E" = { action = "spawn strata", repeat = false }
+"Mod+B" = { action = "spawn helium-browser --new-window", repeat = false }
+"Mod+5" = { action = "spawn motrix", repeat = false }
+"Mod+6" = { action = "spawn /opt/helium-browser-bin/helium-wrapper --profile-directory=Default --app-id=agimnkijcaahngcdmfeangaknmldooml", repeat = false }
+"Mod+7" = { action = "spawn brave-origin", repeat = false }
+"Mod+8" = { action = "spawn claude-desktop", repeat = false }
+"Mod+9" = { action = "spawn chatgpt", repeat = false }
+"Mod+0" = { action = "spawn rio -e nvim", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Vicinae Launcher
+# ------------------------------------------------------------------------------
+
+"Mod+Ctrl+V" = { action = "spawn vicinae vicinae://launch/clipboard/history", repeat = false }
+"Mod+Ctrl+E" = { action = "spawn vicinae vicinae://launch/core/search-emojis", repeat = false }
+"Ctrl+Alt+C" = { action = "spawn vicinae vicinae://launch/ai/chat", repeat = false }
+"Ctrl+Alt+V" = { action = "spawn vicinae dictation toggle", repeat = false }
+"Ctrl+Alt+Shift+V" = { action = "spawn vicinae vicinae://launch/dictation/history", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Noctalia System
+# ------------------------------------------------------------------------------
+
+# Screenshot
+"Print" = { action = "spawn noctalia msg screenshot-region --no-remember-last-region", repeat = false }
+"Alt+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
+"Ctrl+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
+"Mod+Ctrl+X" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }
+"Ctrl+Alt+Print" = { action = "spawn noctalia msg screenshot-fullscreen all", repeat = false }
+
+# Shell
+"Mod+Comma" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+"Mod+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
+"Mod+Ctrl+B" = { action = "spawn noctalia msg bar-show", repeat = false }
+"Mod+Ctrl+Delete" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+"Mod+Ctrl+N" = { action = "spawn noctalia msg panel-toggle control-center notifications", repeat = false }
+"Mod+Ctrl+Alt+N" = { action = "spawn noctalia msg notification-clear-active", repeat = false }
+"Mod+Ctrl+U" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Noctalia Plugins
+# ------------------------------------------------------------------------------
+
+# Screen-Recorder
+"Mod+Ctrl+R" = { action = "submap screen-recorder ", repeat = false }
+"submap[screen-recorder],R" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle", submap = "reset"}
+"submap[screen-recorder],S" = { action = "spawn noctalia msg plugin noctalia/screen_recorder:service all toggle region", submap = "reset"}
+
+# Screen-Toolkit
+"Mod+Ctrl+T" = { action = "submap screen-toolkit ", repeat = false }
+"submap[screen-toolkit],T" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all toggle", submap = "reset"}
+"submap[screen-toolkit],O" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all ocr", submap = "reset"}
+"submap[screen-toolkit],Q" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all qr", submap = "reset"}
+"submap[screen-toolkit],M" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all measure", submap = "reset"}
+"submap[screen-toolkit],L" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all lens", submap = "reset"}
+"submap[screen-toolkit],C" = { action = "spawn noctalia msg plugin alexander/screen-toolkit:service all colorPicker", submap = "reset"}
+
+# ------------------------------------------------------------------------------
+# Scratchpads
+# ------------------------------------------------------------------------------
+
+"Mod+Alt+Return" = { action = "scratchpad-toggle general", repeat = false }
+"Mod+Alt+Shift+Return" = "scratchpad-focus-next general"
+"Mod+Ctrl+Alt+Return" = "window-toggle-scratchpad general"
+
+# "Mod+E" = { action = "scratchpad-toggle explorer", repeat = false }
+
+"Mod+Alt+N" = { action = "scratchpad-toggle notes", repeat = false }
+"Mod+Alt+0" = { action = "scratchpad-toggle music", repeat = false }
+"Mod+Alt+9" = { action = "scratchpad-toggle gmail", repeat = false }
+"Mod+Alt+8" = { action = "scratchpad-toggle whatsapp", repeat = false }
+
+# ------------------------------------------------------------------------------
+# General
+# ------------------------------------------------------------------------------
+
+# System
+"Mod+Ctrl+Alt+R" = { action = "config-reload", repeat = false }
+"Mod+Ctrl+Alt+Slash" = { action = "cheatsheet-toggle", repeat = false }
+"Mod+Alt+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+
+"Mod+D" = { action = "overview-toggle", repeat = false }
+"Mod+Alt+D" = { action = "workspace-toggle-show-desktop", repeat = false }
+
+"Mod+Ctrl+Return" = { action = "window-close", repeat = false }
+"Mod+Escape" = { action = "window-kill", repeat = false }
+
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+F" = { action = "window-toggle-floating", repeat = false }
+"Mod+Alt+F" = { action = "window-focus-switch-floating", repeat = false }
+
+"Mod+Alt+Minus" = { action = "window-minimize", repeat = false }
+"Mod+Alt+Equal" = { action = "window-restore-minimized", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Screencast
+# ------------------------------------------------------------------------------
+
+"Mod+Ctrl+Alt+W" = { action = "screencast-set-window", repeat = false }
+"Mod+Ctrl+Alt+M" = { action = "screencast-set-output", repeat = false }
+"Mod+Ctrl+Alt+C" = { action = "screencast-clear", repeat = false }
+"Mod+Ctrl+Alt+Shift+M" = { action = "screencast-follow-output", repeat = false }
+"Mod+Ctrl+Alt+Shift+W" = { action = "screencast-follow-window", repeat = false }
+"Mod+Ctrl+Alt+Shift+F" = { action = "screencast-follow-stop", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Focus
+# ------------------------------------------------------------------------------
+
+# Change focus between columns and windows
+"Mod+H" = "window-focus-left"
+"Mod+J" = "window-focus-down"
+"Mod+K" = "window-focus-up"
+"Mod+L" = "window-focus-right"
+
+# Change focus between the first and last column
+"Mod+I" = "column-focus-first"
+"Mod+O" = "column-focus-last"
+
+# Change the focus between outputs
+"Mod+Alt+H" = "output-focus-left"
+"Mod+Alt+J" = "output-focus-down"
+"Mod+Alt+K" = "output-focus-up"
+"Mod+Alt+L" = "output-focus-right"
+
+# Change the focus between worksapces
+"Mod+Alt+I" = "workspace-next"
+"Mod+Alt+O" = "workspace-previous"
+
+# Change the focus between windows in a worksapce
+"Mod+Tab" = { action = "window-focus-next", repeat = false }
+"Mod+Shift+Tab" = { action = "window-focus-previous", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Move
+# ------------------------------------------------------------------------------
+
+# Move focused column/window to the center of the screen
+"Mod+Alt+Space" = { action = "window-center", repeat = false }
+"Mod+Alt+Shift+Space" = { action = "column-center", repeat = false }
+
+# Move the focused column/window to a specific direction
+"Mod+Ctrl+H" = "column-move-left"
+"Mod+Ctrl+J" = "window-move-down"
+"Mod+Ctrl+K" = "window-move-up"
+"Mod+Ctrl+L" = "column-move-right"
+
+# Move the column to the first or last position in the current workspace
+"Mod+Ctrl+I" = "column-move-to-first"
+"Mod+Ctrl+O" = "column-move-to-last"
+
+# Move the column to the next or previous workspace
+"Mod+Ctrl+Alt+I" = { action = "column-move-to-workspace-next", repeat = false }
+"Mod+Ctrl+Alt+O" = { action = "column-move-to-workspace-previous", repeat = false }
+
+# Move the column to a specific output
+"Mod+Ctrl+Alt+H" = { action = "column-move-to-output-left", repeat = false }
+"Mod+Ctrl+Alt+J" = { action = "column-move-to-output-down", repeat = false }
+"Mod+Ctrl+Alt+K" = { action = "column-move-to-output-up", repeat = false }
+"Mod+Ctrl+Alt+L" = { action = "column-move-to-output-right", repeat = false }
+
+# Move the whole workspace to a specific output
+"Mod+Ctrl+Alt+Shift+H" = { action = "workspace-move-to-output-left", repeat = false }
+"Mod+Ctrl+Alt+Shift+J" = { action = "workspace-move-to-output-down", repeat = false }
+"Mod+Ctrl+Alt+Shift+K" = { action = "workspace-move-to-output-up", repeat = false }
+"Mod+Ctrl+Alt+Shift+L" = { action = "workspace-move-to-output-right", repeat = false }
+
+# Move the whole workspace up and down in the current output
+"Mod+Ctrl+Alt+Shift+I" = { action = "workspace-move-down", repeat = false }
+"Mod+Ctrl+Alt+Shift+O" = { action = "workspace-move-up", repeat = false }
+
+# Move the focused window to a specific direction in the current column
+"Mod+SemiColon" = { action = "window-consume-or-expel-left", repeat = false }
+"Mod+Apostrophe" = { action = "window-consume-or-expel-right", repeat = false }
+
+# Move floating windows to a specific direction on the screen
+"Mod+Ctrl+Shift+H" = { action = "window-move-left", repeat = false }
+"Mod+Ctrl+Shift+J" = { action = "window-move-down", repeat = false }
+"Mod+Ctrl+Shift+L" = { action = "window-move-right", repeat = false }
+"Mod+Ctrl+Shift+K" = { action = "window-move-up", repeat = false }
+
+# Move floating windows by a fixed amount of pixels in a direction
+"Mod+Alt+Shift+H"  = { action = "window-move-by -10 0", repeat = true }
+"Mod+Alt+Shift+J"  = { action = "window-move-by 0 10",  repeat = true }
+"Mod+Alt+Shift+K"    = { action = "window-move-by 0 -10", repeat = true }
+"Mod+Alt+Shift+L" = { action = "window-move-by 10 0",  repeat = true }
+
+# Move floating windows to a specific region of the screen
+"Mod+Alt+Shift+1" = { action = "window-set-region top_left", repeat = false }
+"Mod+Alt+Shift+2" = { action = "window-set-region top_right", repeat = false }
+"Mod+Alt+Shift+3" = { action = "window-set-region bottom_left", repeat = false }
+"Mod+Alt+Shift+4" = { action = "window-set-region bottom_right", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Resize
+# ------------------------------------------------------------------------------
+
+"Mod+Shift+Backspace" = { action = "window-toggle-fullscreen", repeat = false }
+"Mod+Shift+M" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+Shift+Return" = { action = "window-toggle-maximize", repeat = false }
+"Mod+Shift+Space" = { action = "window-set-primary-extent 0.5", repeat = false }
+
+# Cycle vertial and horziontal extents
+"Mod+Slash" = { action = "window-cycle-primary-extent", repeat = false }
+"Mod+Shift+Slash" = { action = "window-cycle-secondary-extent", repeat = false }
+
+# Precisely resize windows
+"Mod+Shift+H" = "window-modify-primary-extent -0.1"
+"Mod+Shift+L" = "window-modify-primary-extent +0.1"
+"Mod+Shift+J" = "window-modify-secondary-extent -0.1"
+"Mod+Shift+K" = "window-modify-secondary-extent +0.1"
+
+# ------------------------------------------------------------------------------
+# Layouts
+# ------------------------------------------------------------------------------
+
+"Mod+1" = { action = "workspace-set-layout scrolling", repeat = false }
+"Mod+2" = { action = "workspace-set-layout stacking", repeat = false }
+"Mod+3" = { action = "workspace-set-layout dwindle", repeat = false }
+"Mod+4" = { action = "workspace-set-layout master", repeat = false }
+
+# Switch between horizontal and vertical split layouts (dwindle and master only)
+"Mod+Alt+Backslash" = { action = "layout-toggle-split", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Tab groups
+# ------------------------------------------------------------------------------
+
+"Mod+Ctrl+Space" = { action = "column-toggle-tabbed", repeat = false }
+"Mod+Alt+B" = { action = "column-toggle-tab-bar", repeat = false }
+
+"Mod+Alt+Shift+O" = { action = "column-focus-tab-next", repeat = false }
+"Mod+Alt+Shift+I" = { action = "column-focus-tab-previous", repeat = false }
+
+# ------------------------------------------------------------------------------
+# Volume, Brightness, and Media
+# ------------------------------------------------------------------------------
+
+"XF86AudioRaiseVolume" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", allow_when_locked = true, repeat = false }
+"XF86AudioMicMute" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle", allow_when_locked = true, repeat = false }
+
+"XF86MonBrightnessUp" = { action = "spawn brightnessctl --class=backlight set +10%", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn brightnessctl --class=backlight set 10%-", allow_when_locked = true }
+
+"Mod+Ctrl+P" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
+"Mod+Ctrl+Comma" = { action = "spawn playerctl previous", allow_when_locked = true, repeat = false }
+"Mod+Ctrl+Period" = { action = "spawn playerctl next", allow_when_locked = true, repeat = false }
+
