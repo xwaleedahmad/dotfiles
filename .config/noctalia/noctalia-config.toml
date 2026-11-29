@@ -1,0 +1,369 @@
+[audio]
+colorize_icons = true
+
+[bar]
+order = [ "default" ]
+
+    [bar.default]
+    auto_hide = false
+    border = "primary"
+    capsule = true
+    capsule_border = "primary_container"
+    capsule_group = []
+    capsule_opacity = 0.99999997764825821
+    capsule_thickness = 0.74999998696148396
+    center = [ "clock" ]
+    concave_edge_corners = false
+    end = [ "tray", "notifications", "volume", "bluetooth", "network", "battery" ]
+    font_family = "Inter"
+    layer = "overlay"
+    margin_edge = 6
+    margin_ends = 280
+    margin_opposite_edge = 0
+    padding = 8
+    reserve_space = false
+    show_on_workspace_switch = false
+    smart_auto_hide = true
+    start = [ "workspaces", "cpu", "ram", "privacy" ]
+    thickness = 36
+    widget_spacing = 6
+
+        [bar.default.actions]
+        middle = "none"
+
+[control_center]
+show_session_button = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "dark_mode"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "8bury/lid-guard:lid-guard-toggle"
+
+    [[control_center.shortcuts]]
+    type = "noctalia/screen_recorder:toggle"
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+colorize_icons = true
+
+[location]
+address = "Sargodha, Pakistan"
+
+[lockscreen]
+blur_intensity = 0.19999999552965164
+fingerprint = false
+monitors = [ "eDP-1" ]
+transition = [ "melt" ]
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@eDP-1-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 944.00006103515625
+    cy = 889.0
+    enabled = false
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1-2"]
+    box_height = 70.0
+    box_width = 320.0
+    cx = 768.0
+    cy = 717.0
+    output = "eDP-1"
+    placement_height = 864.0
+    placement_width = 1536.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = false
+        show_media = true
+        show_password_reveal = false
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
+
+[nightlight]
+force = false
+temperature_day = 3500
+
+[notification]
+colorize_icons = true
+layer = "overlay"
+
+[osd.kinds]
+bluetooth = false
+caffeine = false
+dnd = false
+lock_keys = false
+power_profile = false
+wifi = false
+
+[plugin_settings."noctalia/screen_recorder"]
+audio_codec = "aac"
+audio_source = "none"
+copy_to_clipboard = true
+resolution = "1920x1080"
+
+[plugins]
+enabled = [ "noctalia/screen_recorder", "noctalia/notes", "8bury/lid-guard", "alexander/screen-toolkit" ]
+
+[shell]
+app_icon_color = "on_surface"
+avatar_path = "/home/waleed/Pictures/Me/icon.png"
+button_borders = false
+card_borders = false
+clipboard_enabled = false
+corner_radius_scale = 1.2000000178813934
+font_family = "Inter"
+lang = "en"
+polkit_agent = true
+polkit_colorize_icons = true
+popup_borders = false
+screen_time_colorize_icons = true
+screen_time_enabled = true
+
+    [shell.animation]
+    speed = 2.0000000298023224
+
+    [shell.launcher]
+    colorize_icons = true
+    compact = true
+
+    [shell.panel]
+    control_center_placement = "floating"
+    control_center_position = "center"
+    session_placement = "floating"
+    session_position = "center"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.screenshot]
+    confirm_region = true
+    directory = "/home/waleed/Pictures/Screenshots"
+    remember_last_region = true
+    show_cursor = true
+
+    [[shell.session.actions]]
+    action = "lock"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "1"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "lock_and_suspend"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "2"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "logout"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "3"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "reboot"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "4"
+    variant = "default"
+
+    [[shell.session.actions]]
+    action = "shutdown"
+    countdown_seconds = 0.0
+    enabled = true
+    shortcut = "5"
+    variant = "destructive"
+
+    [shell.window_switcher]
+    colorize_icons = true
+
+[system.monitor]
+cpu_temp_activity_threshold = 70
+cpu_temp_critical_threshold = 90
+cpu_usage_activity_threshold = 60
+ram_pct_activity_threshold = 85
+ram_pct_critical_threshold = 95
+
+[theme]
+builtin = "Catppuccin"
+community_palette = "Catppuccin Mocha Lavender"
+mode = "dark"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kcolorscheme", "kitty", "niri", "qt", "umbriel", "wezterm" ]
+    community_ids = [
+        "claude-code",
+        "opencode",
+        "brave-origin",
+        "discord",
+        "telegram",
+        "libreoffice",
+        "obsidian",
+        "vscode",
+        "obs",
+        "bat",
+        "fzf",
+        "lazygit",
+        "rio",
+        "yazi"
+    ]
+
+[wallpaper]
+directory = "/home/waleed/Pictures/Wallpapers"
+transition = [ "disc" ]
+transition_on_startup = true
+
+    [wallpaper.default]
+    path = "/home/waleed/Pictures/Wallpapers/catppuccin-mocha/090.jpeg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/waleed/Pictures/Wallpapers/catppuccin-mocha/090.jpeg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/waleed/Pictures/Wallpapers/catppuccin-mocha/090.jpeg"
+
+    [[wallpaper.favorite]]
+    community_palette = "Peche"
+    palette_source = "community"
+    path = "/home/waleed/Pictures/Wallpapers/034.jpg"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    community_palette = "Creamy Forest"
+    palette_source = "community"
+    path = "/home/waleed/Pictures/Wallpapers/032.jpg"
+    theme_mode = "light"
+
+    [[wallpaper.favorite]]
+    community_palette = "Catppuccin Mocha Lavender"
+    palette_source = "community"
+    path = "/home/waleed/Pictures/Wallpapers/catppuccin-mocha/090.jpeg"
+    theme_mode = "dark"
+
+    [[wallpaper.favorite]]
+    community_palette = "Catppuccin Mocha Lavender"
+    palette_source = "community"
+    path = "/home/waleed/Pictures/Wallpapers/catppuccin-mocha/031.jpg"
+    theme_mode = "dark"
+
+[widget.active_window]
+colorize_icons = true
+display = "text_only"
+enabled = false
+max_length = 200
+min_length = 10
+
+[widget.clock]
+anchor = true
+format = "{:%I:%M %p - %a %b %-d}"
+
+[widget.control-center]
+glyph = "navigation-filled"
+
+[widget.input_volume]
+mute_color = "on_surface"
+show_label = false
+
+[widget.lock_keys]
+hide_when_off = true
+
+[widget.network]
+show_label = false
+vpn_status = "both"
+
+[widget.privacy]
+active_color = "on_surface"
+hide_inactive = true
+icon_spacing = 8
+
+[widget.ram]
+stat = "ram_pct"
+
+[widget.taskbar]
+colorize_icons = true
+
+[widget.tray]
+capsule_opacity = 0.97999999999999998
+capsule_padding = 8
+colorize_icons = true
+hidden = [ "nm-applet", "clock", "motrix", "kdeconnect-indicator" ]
+pinned = []
+
+[widget.volume]
+mute_color = "on_surface"
+show_label = false
+
+[widget.weather]
+show_condition = false
+
+[widget.workspaces]
+colorize_icons = true
+empty_color = "on_secondary"
+hide_when_empty = true
+occupied_color = "outline_variant"
+show_labels = false
