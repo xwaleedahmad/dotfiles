@@ -5,8 +5,10 @@
 # ------------------------------------------------------------------------------
 
 "Mod+Space" = { action = "spawn vicinae toggle", repeat = false }
+"Alt+F2" = { action = "spawn fuzzel", repeat = false }
 "Mod+Return" = { action = "spawn rio", repeat = false }
 "Mod+E" = { action = "spawn strata", repeat = false }
+"Mod+Shift+E" = { action = "spawn nautilus --new-window", repeat = false }
 "Mod+B" = { action = "spawn helium-browser --new-window", repeat = false }
 "Mod+5" = { action = "spawn motrix", repeat = false }
 "Mod+6" = { action = "spawn /opt/helium-browser-bin/helium-wrapper --profile-directory=Default --app-id=agimnkijcaahngcdmfeangaknmldooml", repeat = false }
@@ -30,7 +32,7 @@
 # ------------------------------------------------------------------------------
 
 # Screenshot
-"Print" = { action = "spawn noctalia msg screenshot-region --no-remember-last-region", repeat = false }
+"Print" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Alt+Print" = { action = "spawn noctalia msg screenshot-fullscreen", repeat = false }
 "Ctrl+Print" = { action = "spawn noctalia msg screenshot-window", repeat = false }
 "Mod+Ctrl+X" = { action = "spawn noctalia msg screenshot-annotate", repeat = false }

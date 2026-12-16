@@ -41,16 +41,6 @@ phonecam() {
       --v4l2-sink=/dev/video5
 }
 
-# yazi
-function y() {
-  local tmp cwd
-  tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
-  command yazi "$@" --cwd-file="$tmp"
-  IFS= read -r -d '' cwd <"$tmp"
-  [ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
-  command rm -f -- "$tmp"
-}
-
 ### --- Environment & Paths --- ###
 
 export PATH="$HOME/.cargo/bin:$PATH"
