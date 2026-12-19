@@ -147,6 +147,11 @@ end
 
 local function project_web_formatter(bufnr)
 	local formatter = M.get_js_tools(bufnr).formatter
+	-- Conform's `biome` formatter only runs `biome format`. `biome-check` runs
+	-- `biome check --write`, which also applies organize-imports (and safe lint fixes).
+	if formatter == "biome" then
+		return { "biome-check" }
+	end
 	return formatter and { formatter } or {}
 end
 
