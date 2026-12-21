@@ -25,6 +25,7 @@ fi
 
 ### --- Aliases & Functions --- ###
 
+alias sudo='sudo '
 alias ff='fastfetch'
 alias fw='firewall-cmd'
 alias ll='ls -lh --color=auto'

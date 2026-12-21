@@ -1,0 +1,26 @@
+[tools]
+node = "lts"
+bun = "latest"
+npm = "latest"
+go = "latest"
+php = "latest"
+agy = "latest"
+claude = "latest"
+opencode = "latest"
+
+[settings]
+dotfiles.default_mode = "copy"
+
+[dotfiles]
+"~/.config/fastfetch" = {}
+"~/.config/fuzzel" = {}
+"~/.config/niri" = {}
+"~/.config/noctalia" = {}
+"~/.config/nvim" = {}
+"~/.config/rio" = {}
+"~/.config/starship.toml" = {}
+"~/.config/tmux" = { exclude = ["plugins"] }
+"~/.config/umbriel" = {}
+"~/.config/yazi" = {}
+"~/.zshrc" = {}
+"~/scripts" = {}
