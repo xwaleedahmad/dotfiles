@@ -3,7 +3,7 @@
 # ------------------------------------------------------------------------------
 
 [[window_rule]]
-opacity = 0.90
+opacity = 1.00
 blur = true
 blur_popups = false
 default_maximize = false

@@ -42,15 +42,17 @@
 "Mod+Comma" = { action = "spawn noctalia msg settings-toggle", repeat = false }
 "Mod+S" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
 "Mod+W" = { action = "spawn noctalia msg panel-toggle wallpaper", repeat = false }
-"Mod+Ctrl+B" = { action = "spawn noctalia msg bar-show", repeat = false }
+"Mod+Ctrl+B" = { action = "spawn noctalia msg bar-toggle", repeat = false }
 "Mod+Ctrl+Delete" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
 "Mod+Ctrl+N" = { action = "spawn noctalia msg panel-toggle control-center notifications", repeat = false }
 "Mod+Ctrl+Alt+N" = { action = "spawn noctalia msg notification-clear-active", repeat = false }
-"Mod+Ctrl+U" = { action = "spawn noctalia msg panel-toggle noctalia/notes:panel", repeat = false }
 
 # ------------------------------------------------------------------------------
 # Noctalia Plugins
 # ------------------------------------------------------------------------------
+
+"Mod+C" = { action = "spawn noctalia msg panel-toggle faminec/clock:panel", repeat = false }
+"Mod+U" = { action = "spawn noctalia msg panel-toggle sebastianll28/llkanban:board", repeat = false }
 
 # Screen-Recorder
 "Mod+Ctrl+R" = { action = "submap screen-recorder ", repeat = false }

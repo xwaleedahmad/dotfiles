@@ -1,156 +1,179 @@
 binds {
 
-    // Launch Programs
-    Mod+Space hotkey-overlay-title="Application Launcher: Vicinae" { spawn "vicinae" "toggle"; }
-    Mod+Return hotkey-overlay-title="Terminal: Wezterm" { spawn "wezterm"; }
-    Mod+E hotkey-overlay-title="File Explorer: Yazi" { spawn "spawn wezterm start -- yazi" ; }
-    Mod+Shift+E hotkey-overlay-title="File Explorer: Nautilus" { spawn "nautilus" "--new-window"; }
-    Mod+B hotkey-overlay-title="Browser: Helium" { spawn "helium-browser"; }
-    Mod+5 hotkey-overlay-title="Claude" { spawn "claude-desktop"; }
-    Mod+6 hotkey-overlay-title="ChatGPT" { spawn-sh "chatgpt --ozone-platform=wayland"; }
-    Mod+7 hotkey-overlay-title="Browser: Brave-Origin" { spawn "brave-origin"; }
-    Mod+8 hotkey-overlay-title="Neovim" { spawn "wezterm" "start" "--" "nvim"; }
-    Mod+9 hotkey-overlay-title="Obsidian" { spawn "obsidian"; }
-    Mod+0 hotkey-overlay-title="Motrix" { spawn "motrix"; }
- 
-    // Vicinae Actions
-    Mod+Ctrl+V { spawn-sh "vicinae vicinae://launch/clipboard/history"; }
-    Mod+Ctrl+E { spawn-sh "vicinae vicinae://launch/core/search-emojis"; }
+//  ------------------------------------------------------------------------------
+//  Applications
+// ------------------------------------------------------------------------------
 
-    // Noctalia Actions
-    Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
-    Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
-    Mod+Ctrl+B { spawn-sh "noctalia msg bar-show"; }
-    Mod+Ctrl+Alt+R { spawn-sh "noctalia msg config-reload"; }
-    Mod+Ctrl+Delete { spawn-sh "noctalia msg panel-toggle session"; }
-    Mod+Ctrl+N { spawn-sh "noctalia msg panel-toggle control-center notifications"; }
-    Mod+Ctrl+U { spawn-sh "noctalia msg panel-toggle noctalia/notes:panel"; }
+Mod+Space hotkey-overlay-title="Application Launcher" { spawn "vicinae" "toggle"; }
+Mod+Return hotkey-overlay-title="Terminal" { spawn "rio"; }
+Mod+E hotkey-overlay-title="File Explorer" { spawn "strata" ; }
+Mod+Shift+E hotkey-overlay-title="File Explorer Secondary" { spawn "nautilus" "--new-window"; }
+Mod+B hotkey-overlay-title="Browser" { spawn "helium-browser"; }
+Mod+5 hotkey-overlay-title="Motrix" { spawn "motrix"; }
+Mod+6 hotkey-overlay-title="Youtube" { spawn-sh "/opt/helium-browser-bin/helium-wrapper --profile-directory=Default --app-id=agimnkijcaahngcdmfeangaknmldooml"; }
+Mod+7 hotkey-overlay-title="Browser" { spawn "brave-origin"; }
+Mod+8 hotkey-overlay-title="Claude" { spawn "claude-desktop"; }
+Mod+9 hotkey-overlay-title="ChatGPT" { spawn-sh "chatgpt --ozone-platform=wayland"; }
+Mod+0 hotkey-overlay-title="Neovim" { spawn "rio" "-e" "nvim"; }
 
-    Mod+Ctrl+Z { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all toggle"; }
-    Mod+Ctrl+C { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all colorPicker"; }
-    Mod+Ctrl+T { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all ocr"; }
-    Mod+Ctrl+Q { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all qr"; }
-    Mod+Ctrl+M { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all measure"; }
-    Mod+Ctrl+Y { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all lens"; }
+// ------------------------------------------------------------------------------
+// Vicinae Launcher
+// ------------------------------------------------------------------------------
 
-    // Screenshot
-    Print { screenshot; }
-    Alt+Print { screenshot-screen; }
-    Ctrl+Print { screenshot-window; }
-    Mod+Ctrl+X { spawn-sh "noctalia msg screenshot-annotate"; }
-    Ctrl+Alt+Print { spawn-sh "noctalia msg screenshot-fullscreen all"; }
+Mod+Ctrl+V { spawn-sh "vicinae vicinae://launch/clipboard/history"; }
+Mod+Ctrl+E { spawn-sh "vicinae vicinae://launch/core/search-emojis"; }
+Ctrl+Alt+C { spawn-sh "vicinae vicinae://launch/ai/chat"; }
+Ctrl+Alt+V { spawn-sh "vicinae dictation toggle"; }
+Ctrl+Alt+Shift+V { spawn-sh "vicinae vicinae://launch/dictation/history"; }
 
-    // Niri Actions
-    Mod+Ctrl+Alt+Delete { quit; }
-    Mod+Ctrl+Alt+P { power-off-monitors; }
-    Mod+Ctrl+Alt+Slash { show-hotkey-overlay; }
+// ------------------------------------------------------------------------------
+// Noctalia System
+// -----------------------------------------------------------------------------
 
-    // Dynamic Cast
-    Mod+Ctrl+Alt+W { set-dynamic-cast-window; }
-    Mod+Ctrl+Alt+M { set-dynamic-cast-monitor; }
-    Mod+Ctrl+Alt+C { clear-dynamic-cast-target; }
+// Screenshot
+Print { spawn-sh "noctalia msg screenshot-region"; }
+Alt+Print { spawn-sh "noctalia msg screenshot-fullscreen"; }
+Ctrl+Print { spawn-sh "noctalia msg screenshot-window"; }
+Mod+Ctrl+X { spawn-sh "noctalia msg screenshot-annotate"; }
+Ctrl+Alt+Print { spawn-sh "noctalia msg screenshot-fullscreen all"; }
 
-    Mod+Shift+Return { maximize-column; }
-    Mod+Shift+Backspace { fullscreen-window; }
-    Mod+Shift+M { maximize-window-to-edges; }
-    Mod+Alt+Return { expand-column-to-available-width; }
-    Mod+Shift+Space { set-column-width "50%"; }
+// Shell
+Mod+Comma { spawn-sh "noctalia msg settings-toggle"; }
+Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
+Mod+W { spawn-sh "noctalia msg panel-toggle wallpaper"; }
+Mod+Ctrl+B { spawn-sh "noctalia msg bar-toggle"; }
+Mod+Ctrl+Delete { spawn-sh "noctalia msg panel-toggle session"; }
+Mod+Ctrl+N { spawn-sh "noctalia msg panel-toggle control-center notifications"; }
+Mod+Ctrl+Alt+N { spawn-sh "noctalia msg notification-clear-active"; }
 
-    Mod+D { toggle-overview; }
-    Mod+F { toggle-window-floating; }
-    Mod+Shift+F { switch-focus-between-floating-and-tiling; }
+// ------------------------------------------------------------------------------
+// Noctalia Plugins
+// ------------------------------------------------------------------------------
 
-    Mod+Ctrl+Return { close-window; }
-    Mod+Alt+Space { center-column; }
-    // Mod+Alt+Space { center-visible-columns; }
-    // Windows in this column will appear as vertical tabs, rather than stacked on top of each other.
-    Mod+Ctrl+Space { toggle-column-tabbed-display; }
+Mod+C { spawn-sh "noctalia msg panel-toggle faminec/clock:panel"; }
+Mod+U { spawn-sh "noctalia msg panel-toggle sebastianll28/llkanban:board"; }
 
-    // change focus between columns.
-    Mod+H  { focus-column-left; }
-    Mod+J  { focus-window-down; }
-    Mod+K    { focus-window-up; }
-    Mod+L { focus-column-right; }
-    Mod+I { focus-column-first; }
-    Mod+O  { focus-column-last; }
+Mod+Ctrl+Z { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all toggle"; }
+Mod+Ctrl+C { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all colorPicker"; }
+Mod+Ctrl+T { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all ocr"; }
+Mod+Ctrl+Q { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all qr"; }
+Mod+Ctrl+M { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all measure"; }
+Mod+Ctrl+Y { spawn-sh "noctalia msg plugin alexander/screen-toolkit:service all lens"; }
 
-    // move columns around to change their position.
-    Mod+Ctrl+H  { move-column-left; }
-    Mod+Ctrl+J  { move-window-down; }
-    Mod+Ctrl+K    { move-window-up; }
-    Mod+Ctrl+L { move-column-right; }
-    Mod+Ctrl+I { move-column-to-first; }
-    Mod+Ctrl+O  { move-column-to-last; }
+// ------------------------------------------------------------------------------
+// Niri
+// ------------------------------------------------------------------------------
 
-    // change focus between monitors.
-    Mod+Alt+H  { focus-monitor-left; }
-    Mod+Alt+J  { focus-monitor-down; }
-    Mod+Alt+K    { focus-monitor-up; }
-    Mod+Alt+L { focus-monitor-right; }
+Mod+Ctrl+Alt+Delete { quit; }
+Mod+Ctrl+Alt+P { power-off-monitors; }
+Mod+Ctrl+Alt+Slash { show-hotkey-overlay; }
 
-    // move column to another monitor.
-    Mod+Alt+Ctrl+H  { move-column-to-monitor-left; }
-    Mod+Alt+Ctrl+J  { move-column-to-monitor-down; }
-    Mod+Alt+Ctrl+K    { move-column-to-monitor-up; }
-    Mod+Alt+Ctrl+L { move-column-to-monitor-right; }
-    // Alternatively, there are commands to move just a single window:
-    // Mod+Shift+Ctrl+Left  { move-window-to-monitor-left; }
+// Dynamic Cast
+Mod+Ctrl+Alt+W { set-dynamic-cast-window; }
+Mod+Ctrl+Alt+M { set-dynamic-cast-monitor; }
+Mod+Ctrl+Alt+C { clear-dynamic-cast-target; }
 
-    // move whole workspace to another monitor.
-    Mod+Shift+Alt+Ctrl+H  { move-workspace-to-monitor-left; }
-    Mod+Shift+Alt+Ctrl+J { move-workspace-to-monitor-down; }
-    Mod+Shift+Alt+Ctrl+K  { move-workspace-to-monitor-up; }
-    Mod+Shift+Alt+Ctrl+L { move-workspace-to-monitor-right; }
+Mod+Shift+Return { maximize-column; }
+Mod+Shift+Backspace { fullscreen-window; }
+Mod+Shift+M { maximize-window-to-edges; }
+Mod+Alt+Return { expand-column-to-available-width; }
+Mod+Shift+Space { set-column-width "50%"; }
 
-    // change focus between workspaces
-    Mod+Alt+I { focus-workspace-down; }
-    Mod+Alt+O { focus-workspace-up; }
+Mod+D { toggle-overview; }
+Mod+F { toggle-window-floating; }
+Mod+Shift+F { switch-focus-between-floating-and-tiling; }
 
-    // move column between workspaces
-    Mod+Alt+Ctrl+I { move-column-to-workspace-down; }
-    Mod+Alt+Ctrl+O   { move-column-to-workspace-up; }
-    // Alternatively, there are commands to move just a single window:
-    // Mod+Ctrl+Page_Down { move-window-to-workspace-down; }
+Mod+Ctrl+Return { close-window; }
+Mod+Alt+Space { center-column; }
+// Mod+Alt+Space { center-visible-columns; }
+// Windows in this column will appear as vertical tabs, rather than stacked on top of each other.
+Mod+Ctrl+Space { toggle-column-tabbed-display; }
 
-    // swap position of workspaces with each other
-    Mod+Shift+Alt+Ctrl+I { move-workspace-down; }
-    Mod+Shift+Alt+Ctrl+O { move-workspace-up; }
+// change focus between columns.
+Mod+H  { focus-column-left; }
+Mod+J  { focus-window-down; }
+Mod+K    { focus-window-up; }
+Mod+L { focus-column-right; }
+Mod+I { focus-column-first; }
+Mod+O  { focus-column-last; }
 
-    // Cycling through the width/height presets
-    Mod+Slash { switch-preset-column-width; }
-    Mod+Shift+Slash { switch-preset-window-height; }
+// move columns around to change their position.
+Mod+Ctrl+H  { move-column-left; }
+Mod+Ctrl+J  { move-window-down; }
+Mod+Ctrl+K    { move-window-up; }
+Mod+Ctrl+L { move-column-right; }
+Mod+Ctrl+I { move-column-to-first; }
+Mod+Ctrl+O  { move-column-to-last; }
 
-    // The following binds move the focused window in and out of a nearby column.
-    // If the window is already in a column, they will expel it out.
-    Mod+SemiColon  { consume-or-expel-window-left; }
-    Mod+Apostrophe { consume-or-expel-window-right; }
+// change focus between monitors.
+Mod+Alt+H  { focus-monitor-left; }
+Mod+Alt+J  { focus-monitor-down; }
+Mod+Alt+K    { focus-monitor-up; }
+Mod+Alt+L { focus-monitor-right; }
 
-    // Finer width/height adjustments.
-    // Adjust width in either pixels or percentage.
-    // Adjust width as a percentage of screen width: "-10%" or "+10%"
-    Mod+Shift+H { set-column-width "-10%"; }
-    Mod+Shift+L { set-column-width "+10%"; }
-    Mod+Shift+J { set-window-height "-10%"; }
-    Mod+Shift+K { set-window-height "+10%"; }
+// move column to another monitor.
+Mod+Alt+Ctrl+H  { move-column-to-monitor-left; }
+Mod+Alt+Ctrl+J  { move-column-to-monitor-down; }
+Mod+Alt+Ctrl+K    { move-column-to-monitor-up; }
+Mod+Alt+Ctrl+L { move-column-to-monitor-right; }
+// Alternatively, there are commands to move just a single window:
+// Mod+Shift+Ctrl+Left  { move-window-to-monitor-left; }
 
-    // Example volume keys mappings for PipeWire & WirePlumber.
-    XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0"; }
-    XF86AudioLowerVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-"; }
-    XF86AudioMute        allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
-    XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
+// move whole workspace to another monitor.
+Mod+Shift+Alt+Ctrl+H  { move-workspace-to-monitor-left; }
+Mod+Shift+Alt+Ctrl+J { move-workspace-to-monitor-down; }
+Mod+Shift+Alt+Ctrl+K  { move-workspace-to-monitor-up; }
+Mod+Shift+Alt+Ctrl+L { move-workspace-to-monitor-right; }
 
-    // Example media keys mapping using playerctl.
-    // This will work with any MPRIS-enabled media player.
-    Mod+Ctrl+P allow-when-locked=true { spawn-sh "playerctl play-pause"; }
-    Mod+Ctrl+Comma allow-when-locked=true { spawn-sh "playerctl previous"; }
-    Mod+Ctrl+Period allow-when-locked=true { spawn-sh "playerctl next"; }
+// change focus between workspaces
+Mod+Alt+I { focus-workspace-down; }
+Mod+Alt+O { focus-workspace-up; }
 
-    // Example brightness key mappings for brightnessctl.
-    XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
-    XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
+// move column between workspaces
+Mod+Alt+Ctrl+I { move-column-to-workspace-down; }
+Mod+Alt+Ctrl+O   { move-column-to-workspace-up; }
+// Alternatively, there are commands to move just a single window:
+// Mod+Ctrl+Page_Down { move-window-to-workspace-down; }
 
-    // The allow-inhibiting=false property can be applied to other binds as well,
-    // which ensures niri always processes them, even when an inhibitor is active.
-    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+// swap position of workspaces with each other
+Mod+Shift+Alt+Ctrl+I { move-workspace-down; }
+Mod+Shift+Alt+Ctrl+O { move-workspace-up; }
+
+// Cycling through the width/height presets
+Mod+Slash { switch-preset-column-width; }
+Mod+Shift+Slash { switch-preset-window-height; }
+
+// The following binds move the focused window in and out of a nearby column.
+// If the window is already in a column, they will expel it out.
+Mod+SemiColon  { consume-or-expel-window-left; }
+Mod+Apostrophe { consume-or-expel-window-right; }
+
+// Finer width/height adjustments.
+// Adjust width in either pixels or percentage.
+// Adjust width as a percentage of screen width: "-10%" or "+10%"
+Mod+Shift+H { set-column-width "-10%"; }
+Mod+Shift+L { set-column-width "+10%"; }
+Mod+Shift+J { set-window-height "-10%"; }
+Mod+Shift+K { set-window-height "+10%"; }
+
+// Example volume keys mappings for PipeWire & WirePlumber.
+XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1+ -l 1.0"; }
+XF86AudioLowerVolume allow-when-locked=true { spawn-sh "wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.1-"; }
+XF86AudioMute        allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"; }
+XF86AudioMicMute     allow-when-locked=true { spawn-sh "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"; }
+
+// Example media keys mapping using playerctl.
+// This will work with any MPRIS-enabled media player.
+Mod+Ctrl+P allow-when-locked=true { spawn-sh "playerctl play-pause"; }
+Mod+Ctrl+Comma allow-when-locked=true { spawn-sh "playerctl previous"; }
+Mod+Ctrl+Period allow-when-locked=true { spawn-sh "playerctl next"; }
+
+// Example brightness key mappings for brightnessctl.
+XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "+10%"; }
+XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--class=backlight" "set" "10%-"; }
+
+// The allow-inhibiting=false property can be applied to other binds as well,
+// which ensures niri always processes them, even when an inhibitor is active.
+Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
 }
