@@ -15,42 +15,23 @@ setopt SHARE_HISTORY      # Share history between multiple tabs
 setopt HIST_IGNORE_DUPS   # Don't save the same command twice in a row
 setopt HIST_IGNORE_SPACE  # Don't save commands starting with space (good for passwords)
 
-### --- SSH Key Management --- ###
-
-[[ -f ~/.keychain/$HOST-sh ]] && source ~/.keychain/$HOST-sh >/dev/null
-
-if ! ssh-add -l >/dev/null 2>&1; then
-  eval $(keychain --eval --quiet --nogui ~/.ssh/github)
-fi
-
-### --- Aliases & Functions --- ###
+### --- Aliases --- ###
 
 alias sudo='sudo '
 alias ff='fastfetch'
 alias fw='firewall-cmd'
 alias ll='ls -lh --color=auto'
 
-# use phone as a webcam
-phonecam() {
-  sudo modprobe v4l2loopback exclusive_caps=1 card_label="Android Phone" video_nr=5 &&
-    scrcpy --video-source=camera \
-      --camera-size=1921x1080 \
-      --capture-orientation=0 \
-      --camera-id=0 \
-      --camera-zoom=1.4 \
-      --no-audio \
-      --v4l2-sink=/dev/video5
-}
-
 ### --- Environment & Paths --- ###
 
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 
 eval "$(mise activate zsh)"
 eval "$(fzf --zsh)"
 
-### --- Plugins (Turbo Mode / Async) --- ###
+### --- Plugins --- ###
 
 # Base completion engine for Zsh, Improves tab completion behavior
 zinit ice wait'0a' lucid

@@ -14,6 +14,7 @@ dotfiles.default_mode = "copy"
 [dotfiles]
 "~/.config/fastfetch" = {}
 "~/.config/fuzzel" = {}
+"~/.config/mise/config.toml" = {}
 "~/.config/niri" = {}
 "~/.config/noctalia" = {}
 "~/.config/nvim" = {}
@@ -22,5 +23,6 @@ dotfiles.default_mode = "copy"
 "~/.config/tmux" = { exclude = ["plugins"] }
 "~/.config/umbriel" = {}
 "~/.config/yazi" = {}
+"~/.ssh/config" = {}
 "~/.zshrc" = {}
 "~/scripts" = {}
